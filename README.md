@@ -53,6 +53,48 @@ In Visual Studio on Windows, open the `.cpp` file and use **Local Windows Debugg
 
 In this README, add a short explanation written in your own words. State what your program does, which course topics it uses, and paste a sample run from a session you actually completed.
 
+The purpose of this program is to prompt the user for 3 expenses from a road trip.
+It prompts the user for 3 categories and the costs.  It then takes these values and prints 
+them in a table that lines up.  It also prints whether the user spent within thier
+budget of $1000 dollars.  If they spent more than a $1000 the program tells them how
+much the user spent overbudget.  Otherwise it prints that they were in their budget.
+At the end it prints the total money spent on the roadtrip.
+How it works:
+  Starts in main() by passing array catcost[] into the struct "inputs".  Uses a for loop
+  to collect the category and costs 3 times by walking through the array, filling the array values.
+  Once it collects the Categories and costs it passes the array as well as the array size to the 
+  "printexpense" function. It uses the values to print a table that lines up.
+  
+  The for loop in main() also sums the total of the 3 costs inputted and stores it in the variable "total".
+  Next it calls the function "budgetcheck" which passes the address of "total" to a pointer called "*sum" and 
+  passes budget by reference.  The function budgetcheck compares the total cost vs. the budget of 1000
+  and prints whether the costs were on budget or overbudget. At the end it prints the modified value of 
+  "budget" which may or may not have modified in the function "budgetcheck" since it was passed by reference.
+
+Richard's Sample Output run:
+
+Road Trip Expenses: 
+Enter a category: 
+Food
+What was the cost?: 
+100
+Enter a category: 
+Gas
+What was the cost?: 
+1100
+Enter a category: 
+ice chest
+What was the cost?: 
+50
+Category            Cost  
+
+Food................$100.00
+Gas.................$1100.00
+ice chest...........$50.00
+You went $250.00 over your budget
+
+Total Cost $1250.00
+
 The sample session below is only an illustration of format. Your program will differ.
 
 ```
@@ -80,7 +122,7 @@ This program reads three names and scores, prints a table that lines up, and wri
 
 Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
 
-**Demo video link:** _add your link here_
+**Demo video link: https://youtu.be/XP_LImkCzo0
 
 ## Submission
 
